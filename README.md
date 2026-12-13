@@ -18,7 +18,7 @@
 
 I build the infrastructure between AI ambition and enterprise execution: operating models, workflow orchestration, taxonomies, knowledge architecture, quality systems, and human-in-the-loop governance.
 
-Across 30+ years of executive leadership, I have transformed complex products and operations at scale—from a **$180M assessment digitization initiative** and a **$130M SaaS portfolio at Pearson** to the AI-enabled delivery model behind **Work Simplr**.
+At Pearson, I led separate North American launches for two digital learning and assessment products: **MyITLab**, where I held P&L responsibility for a **$130M+ product portfolio**, and **MyAccountingLab**, where I owned the P&L and helped grow digital accounting revenue from approximately **$20M to $180M in four years**. At **Work Simplr**, I built an AI-assisted delivery model with human quality checks.
 
 My work sits at the intersection of enterprise strategy, product, operations, organizational change, and responsible AI. The throughline is simple: make complex systems usable, governable, measurable, and ready to scale.
 
@@ -52,10 +52,10 @@ Built an AI-enabled operating model and **SprintWork™** methodology for orches
 
 Led large-scale digitization, SaaS growth, assessment innovation, and cross-enterprise transformation.
 
-- Directed a **$180M assessment digitization initiative** using machine learning and algorithmic capabilities
-- Led a **$130M SaaS portfolio**
+- **MyITLab:** Led the North American launch and held P&L responsibility for its **$130M+ product portfolio**. Led the commercial partnerships with Microsoft, the product roadmap, integration requirements, and go-to-market work.
+- **MyAccountingLab:** Owned the P&L, led the North American launch, and made faculty onboarding part of the launch plan. Helped grow digital accounting revenue from approximately **$20M to $180M in four years**.
 - Delivered **55% revenue growth**, **400% client growth**, **22% cost reduction**, and **35% faster time to market**
-- Built the **Comprehensive Learner Profile**, Personal & Social Capabilities framework, and **nine microcredentials**
+- **Student success and career readiness:** Negotiated the Conley Readiness Index partnership. Built the **Comprehensive Learner Profile**, Personal & Social Capabilities framework, and **nine microcredentials**.
 - Developed patent-backed intellectual property
 - Established **50+ strategic partnerships representing $120M+**
 - Led teams of **50+** across product, technology, operations, research, and go-to-market functions
