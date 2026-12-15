@@ -19,20 +19,17 @@ At Work Simplr, I designed and built an AI scoping workflow that took the pilot 
 
 ## Selected Work
 
-- **MyAccountingLab | Faculty onboarding.** I made faculty onboarding part of the North American launch plan so instructors had support adopting the new digital assessment product.
-- **MyITLab | From “what” to “where.”** Students stalled on a PivotTable task even though they knew what they were supposed to do. We changed the instructions to show where to act and tested whether learners could move forward.
-- **Work Simplr | Six to 36 scopes a week in the pilot.** A missing deadline stopped the scope from moving forward, and an account manager made the final feasibility call. [See the scoping workflow and design trade-offs](https://github.com/JodiMac1521/ai-scoping-agent-product-architecture).
+- **MyAccountingLab | Built faculty adoption into the launch.** I owned the P&L and led the North American launch. I made faculty onboarding part of the launch plan so instructors had support moving from print to digital assessment.
+- **MyITLab | Showed students where to act.** A roomful of students knew they needed a PivotTable. What they couldn’t find was the right control. We changed the instructions to show exactly where to go, then tested how quickly and accurately students moved to the next task.
+- **Work Simplr | Scaled delivery operations from six to 36 scopes a week in the pilot.** I redesigned intake so the team could handle more work without passing the bottleneck to reviewers. A missing deadline stopped the scope. The account manager still decided whether we could meet it. [See the workflow and trade-offs](https://github.com/JodiMac1521/ai-scoping-agent-product-architecture).
 
 ---
 
 ## What I Build
 
-- **AI-enabled operating models** that connect strategy, people, workflows, data, and governance
-- **Workflow orchestration** that clarifies scoping, routing, review, escalation, and delivery
-- **Taxonomy and knowledge infrastructure** that make content and data findable, reusable, and machine-ready
-- **Human-in-the-loop quality systems** that combine AI speed with accountable expert judgment
-- **Transformation roadmaps** that translate emerging technology into measurable business outcomes
-- **Organizational systems** that help teams adopt new ways of working—not merely new tools
+- **Digital learning and assessment products.** I connect learner experience, faculty adoption, and the commercial decisions that let a product scale.
+- **Operating playbooks that hold up as volume grows.** I define who owns each handoff, what has to be true before work moves forward, and who makes the call when it doesn’t.
+- **AI workflows with built-in controls.** I define what AI can draft, when the workflow must stop, and which commitments require a person’s approval.
 
 ---
 
