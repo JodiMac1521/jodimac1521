@@ -2,9 +2,7 @@
 
 # Jodi McPherson
 
-### AI Infrastructure & Enterprise Transformation Executive
-
-**Building the connective tissue that makes enterprise AI work.**
+### Product & Operations Executive | P&L, Commercial Growth, and AI-Enabled Delivery
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jodi%20McPherson-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jodimac)
 [![Work Simplr](https://img.shields.io/badge/Work%20Simplr-worksimplr.com-D35400?style=flat)](https://worksimplr.com)
@@ -14,13 +12,13 @@
 
 ---
 
-## Executive Profile
+I build products people can use and the operations that make them work at scale. At Pearson, I led separate North American launches for MyITLab and MyAccountingLab and owned the $130M+ MyITLab portfolio P&L. At Work Simplr, I built an AI-assisted scoping workflow that went from six to 36 scopes a week in the pilot. The account manager still made the final call on what we could deliver.
 
-I build the infrastructure between AI ambition and enterprise execution: operating models, workflow orchestration, taxonomies, knowledge architecture, quality systems, and human-in-the-loop governance.
+## Selected Work
 
-At Pearson, I led separate North American launches for two digital learning and assessment products: **MyITLab**, where I held P&L responsibility for a **$130M+ product portfolio**, and **MyAccountingLab**, where I owned the P&L and helped grow digital accounting revenue from approximately **$20M to $180M in four years**. At **Work Simplr**, I built an AI-assisted delivery model with human quality checks.
-
-My work sits at the intersection of enterprise strategy, product, operations, organizational change, and responsible AI. The throughline is simple: make complex systems usable, governable, measurable, and ready to scale.
+- **MyAccountingLab | Faculty onboarding.** I made faculty onboarding part of the North American launch plan so instructors had support adopting the new digital assessment product.
+- **MyITLab | From “what” to “where.”** Students stalled on a PivotTable task even though they knew what they were supposed to do. We changed the instructions to show where to act and tested whether learners could move forward.
+- **Work Simplr | Six to 36 scopes a week in the pilot.** A missing deadline stopped the scope from moving forward, and an account manager made the final feasibility call. [See the scoping workflow and design trade-offs](https://github.com/JodiMac1521/ai-scoping-agent-product-architecture).
 
 ---
 
@@ -43,8 +41,8 @@ Built an AI-enabled operating model and **SprintWork™** methodology for orches
 
 - Generated **$1M+ in cumulative revenue**
 - Served **60+ clients**
-- Built a network spanning **25,000 talent profiles**, **500 schools**, and **5,000+ projects**
-- Achieved **98% project completion** and **86%+ client retention**
+- Built a network spanning **25,000 talent profiles** and **500 schools**
+- Achieved **98% project completion**
 - Designed the taxonomy, scoping, workflow orchestration, QA, and human-in-the-loop governance supporting delivery at scale
 - Participated in **Techstars** and **Gener8tor**
 
@@ -53,7 +51,7 @@ Built an AI-enabled operating model and **SprintWork™** methodology for orches
 Led large-scale digitization, SaaS growth, assessment innovation, and cross-enterprise transformation.
 
 - **MyITLab:** Led the North American launch and held P&L responsibility for its **$130M+ product portfolio**. Led the commercial partnerships with Microsoft, the product roadmap, integration requirements, and go-to-market work.
-- **MyAccountingLab:** Owned the P&L, led the North American launch, and made faculty onboarding part of the launch plan. Helped grow digital accounting revenue from approximately **$20M to $180M in four years**.
+- **MyAccountingLab:** Owned the P&L, led the North American launch, and made faculty onboarding part of the launch plan.
 - Delivered **55% revenue growth**, **400% client growth**, **22% cost reduction**, and **35% faster time to market**
 - **Student success and career readiness:** Negotiated the Conley Readiness Index partnership. Built the **Comprehensive Learner Profile**, Personal & Social Capabilities framework, and **nine microcredentials**.
 - Developed patent-backed intellectual property
@@ -98,7 +96,7 @@ Customer-facing platform for Work Simplr's AI-enabled workforce model. Built wit
 
 ### [SprintWork™ Methodology](https://github.com/JodiMac1521/sprintwork-methodology)
 
-Documentation and implementation resources for the structured sprint framework supporting 5,000+ completed projects.
+Documentation and implementation resources for the structured sprint framework.
 
 ### [Content Sample Library](https://github.com/JodiMac1521/content-samples)
 
