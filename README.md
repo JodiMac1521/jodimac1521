@@ -12,7 +12,7 @@
 
 ---
 
-I lead product and operations in education and technology, with a focus on what to build and how to make it work at scale.  
+I build products people can use and the operations that make them work at scale.  
 At Pearson, I led two North American product launches and owned the $130M+ MyITLab portfolio P&L.  
 I used a contribution-margin model to decide whether to bundle Microsoft Office with our assessments. The Office assessment portfolio doubled in a year.  
 At Work Simplr, I designed and built an AI scoping workflow that took the pilot from six to 36 scopes a week while keeping the final delivery call with the account manager.
