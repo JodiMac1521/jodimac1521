@@ -25,6 +25,14 @@ At Work Simplr, I designed and built an AI scoping workflow that took the pilot 
 
 ---
 
+## Case Samples
+
+- [**Work Simplr: More scopes without handing off the bottleneck**](https://github.com/JodiMac1521/jodimac1521/blob/main/case-samples/work-simplr-scoping.md) · Real pilot: the intake checks and approval behind six to 36 scopes a week.
+- [**Right answer, wrong formula: Should AI draft the feedback?**](https://github.com/JodiMac1521/jodimac1521/blob/main/case-samples/spreadsheet-feedback.md) · Fictional EdTech exercise: compare instructor-written feedback with AI drafts.
+- [**Campus equipment requests: Route the handoff, not just the message**](https://github.com/JodiMac1521/jodimac1521/blob/main/case-samples/equipment-request-routing.md) · Fictional operations exercise: measure whether people get a complete kit, not just whether a request reaches a desk.
+
+---
+
 ## What I Build
 
 - **Digital learning and assessment products.** I connect learner experience, faculty adoption, and the commercial decisions that let a product scale.
